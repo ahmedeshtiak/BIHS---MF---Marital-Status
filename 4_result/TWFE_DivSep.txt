@@ -1,0 +1,23 @@
+TWFE Results — DV: Divorced or Separated		
+	(1)	(2)
+VARIABLES	Age 31 to 45	Child Marriage Age<=55
+		
+has_ngo_mf	-0.00464**	-0.00237*
+	(0.00235)	(0.00137)
+age	0.000142	-0.000212
+	(0.000768)	(0.00204)
+literate	-0.0126	-0.0422
+	(0.0116)	(0.0368)
+has_education	0.00522	-0.0385
+	(0.00479)	(0.0395)
+Constant	0.0161	0.0651
+	(0.0275)	(0.0848)
+		
+Observations	6,078	5,058
+R-squared	0.002	0.006
+Number of pid	3,028	2,723
+FE	Yes	Yes
+Wave FE	Yes	Yes
+Cluster SE	Village	Village
+Robust standard errors in parentheses		
+*** p<0.01, ** p<0.05, * p<0.1		

@@ -1,0 +1,40 @@
+Dynamic TWFE Results — DV: Divorced		
+	(1)	(2)
+VARIABLES	No Controls	Small Household
+		
+rel_m7	0.00283	0.00887
+	(0.00348)	(0.00700)
+rel_m4	0.00152	0.00460
+	(0.00277)	(0.00462)
+rel_m3	0.00481	0.0142**
+	(0.00365)	(0.00654)
+rel_0	0.00176	0.00655*
+	(0.00236)	(0.00385)
+rel_3	-0.000153	0.000756
+	(0.00214)	(0.00272)
+rel_4	8.22e-05	0.00644**
+	(0.00181)	(0.00300)
+age		-0.00128
+		(0.00107)
+age_sq		1.41e-05
+		(1.15e-05)
+hh_head_gender		-0.000730
+		(0.000570)
+literate		5.89e-05
+		(0.000588)
+has_education		-2.53e-05
+		(0.000441)
+Constant	0.00412***	0.0293
+	(0.00155)	(0.0215)
+		
+Observations	13,506	6,386
+R-squared	0.000	0.004
+Number of pid	4,502	2,742
+Controls	No	Yes
+Individual FE	Yes	Yes
+Wave FE	Yes	Yes
+Cluster SE	Village	Village
+Pre-trend F-stat	0.718	2.187
+Pre-trend p-value	0.542	0.0898
+Robust standard errors in parentheses		
+*** p<0.01, ** p<0.05, * p<0.1		

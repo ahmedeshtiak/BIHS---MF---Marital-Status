@@ -1,0 +1,23 @@
+TWFE Results — DV: Separated						
+	(1)	(2)	(3)	(4)	(5)	(6)
+VARIABLES	Female HH Head	Muslim and Age<=55	Baseline	Full Sample	Age<=55	Muslim
+						
+has_ngo_mf	-0.0224**	-0.00257**	-0.00232*	-0.00232*	-0.00212*	-0.00195*
+	(0.0103)	(0.00130)	(0.00119)	(0.00119)	(0.00116)	(0.00103)
+age	-0.000214	0.000749		0.000185	0.000692	0.000193
+	(0.00569)	(0.00109)		(0.000719)	(0.000965)	(0.000803)
+literate	-0.0517	-0.00263		-0.00177	-0.00218	-0.00206
+	(0.0376)	(0.00590)		(0.00476)	(0.00518)	(0.00541)
+has_education	0.0321	0.00630		0.00518	0.00576	0.00577
+	(0.0203)	(0.00433)		(0.00354)	(0.00384)	(0.00400)
+Constant	0.0566	-0.0178	0.00940***	0.000935	-0.0162	0.000676
+	(0.203)	(0.0371)	(0.000687)	(0.0258)	(0.0330)	(0.0287)
+						
+Observations	2,540	11,091	13,506	13,506	12,517	11,956
+R-squared	0.006	0.001	0.000	0.000	0.001	0.000
+Number of pid	1,248	3,953	4,502	4,502	4,446	3,998
+FE	Yes	Yes	Yes	Yes	Yes	Yes
+Wave FE	Yes	Yes	Yes	Yes	Yes	Yes
+Cluster SE	Village	Village	Village	Village	Village	Village
+Robust standard errors in parentheses						
+*** p<0.01, ** p<0.05, * p<0.1						
